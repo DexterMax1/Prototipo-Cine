@@ -1,0 +1,6 @@
+C:\Users\Administrator\Desktop\Cine Proyecto\SistemaDeCines\SistemaDeCines\obj\Debug\net8.0\SistemaDeCines.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\Cine Proyecto\SistemaDeCines\SistemaDeCines\obj\Debug\net8.0\SistemaDeCines.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\Cine Proyecto\SistemaDeCines\SistemaDeCines\obj\Debug\net8.0\SistemaDeCines.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\Cine Proyecto\SistemaDeCines\SistemaDeCines\obj\Debug\net8.0\SistemaDeCines.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\Cine Proyecto\SistemaDeCines\SistemaDeCines\obj\Debug\net8.0\SistemaDeCines.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\Cine Proyecto\SistemaDeCines\SistemaDeCines\obj\Debug\net8.0\SistemaDeCines.MvcApplicationPartsAssemblyInfo.cache
